@@ -6,6 +6,8 @@
 - 開発方針・プロンプト管理用の [`lg_toolkit_guide`](https://github.com/YanTKYS/lg_toolkit_guide) とは分離します
 - 最初から大規模フレームワーク化せず、最小構成から開始します
 
+主な変更は [変更履歴](CHANGELOG.md) を参照してください。
+
 ## このリポジトリで管理するもの
 
 - JavaScript 静的Webツール用テンプレート
